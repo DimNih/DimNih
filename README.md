@@ -26,7 +26,7 @@ I am a software engineering student and full-stack developer focused on building
 
 ### Technical Stack
 
-| Domain | Technologies |
+| Tech | Technologies |
 | :--- | :--- |
 | **Backend & Web** | Laravel, PHP 8+, Node.js, Express, Go (Gin), Python (FastAPI), Livewire, Inertia.js, REST API |
 | **Frontend & UI** | React 19, JavaScript (ES2024+), Tailwind CSS, Vite, Hotwire Turbo, Three.js / R3F |
