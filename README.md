@@ -17,7 +17,7 @@
 
 ### About Me
 
-I am a software engineering student and full-stack developer focused on building reliable, production-ready web platforms, enterprise learning systems, and academic ecosystems. Beyond web engineering, **.
+I am a software engineering student and full-stack developer focused on building reliable, production-ready web platforms, enterprise learning systems, and academic ecosystems. Beyond web engineering.
 
 - **Current Focus:** Enterprise LMS architectures, multi-role RBAC systems, high-performance APIs, and cross-runtime integrations.
 - **Core Ecosystem:** Laravel (11–13), React 19, Node.js/Express, PHP, Go, Python (FastAPI), Kotlin Compose, and C++17 (Android NDK)
