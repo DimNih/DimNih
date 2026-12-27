@@ -42,10 +42,3 @@ I am a software engineering student and full-stack developer focused on building
 
 ---
 
-### GitHub Overview
-
-<div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=DimNih&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=E6EDF3" alt="DimNih GitHub Stats" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DimNih&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E6EDF3" alt="Top Languages" />
-</div>
-
